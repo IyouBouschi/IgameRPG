@@ -4,10 +4,10 @@ Eigenständige Überarbeitung der Startseite auf Grundlage der bereitgestellten 
 
 ## Ziel der Überarbeitung
 
-Die Seitenkomposition orientiert sich jetzt deutlich enger an der Vorlage:
-- kompakte Kopfzeile mit Markenemblem, horizontaler Navigation und Hinweis auf die Anope-Registrierung;
-- großflächiger, atmosphärischer Hero-Bereich;
-- drei nebeneinander angeordnete Spielwelten mit vorhandenen Rahmen- und Emblemgrafiken;
+Die Seitenkomposition wurde in Version 1.2b weiter an die Vorlage angenähert:
+- kompakte, gerahmte Kopfzeile mit Markenemblem, horizontaler Navigation und Hinweis auf die Anope-Registrierung;
+- großflächiger Hero-Bereich mit Werwolf-Emblem links, kleiner Laterne daneben sowie mechanischer Uhr- und Kerzenständer-Dekoration rechts;
+- drei Spielkarten direkt in die Hero-Komposition integriert, mit vorhandenen Rahmen- und Emblemgrafiken;
 - drei kompakte Informationsfelder;
 - schmaler Community-Streifen und mehrspaltiger Footer.
 
