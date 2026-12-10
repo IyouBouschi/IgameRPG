@@ -16,6 +16,7 @@ Die Seitenkomposition orientiert sich jetzt deutlich enger an der Vorlage:
 Die Version bindet vorhandene Dateien direkt aus dem Repository ein. Es werden keine neuen Bilder erzeugt oder bestehende Assets dupliziert.
 
 - `../../images/hero.jpg`
+- `../../images/werwolf.png` und `../../images/latern.png` – transparente Hero-Embleme
 - `../../images/embleme/emblen1.png` bis `emblen4.png`
 - `../../images/ornaments/ornaments.png`
 - `../../images/rahmen/rahmen1.png` und `rahmen2.png`
