@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b07">
+  <meta name="description" content="IgameRPG – Gemeinsam spielen, Geschichten erleben und Abenteuer schreiben.">
+  <title>IgameRPG – Gemeinsam spielen. Geschichten erleben.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#start" aria-label="IgameRPG – Startseite">
+        <img class="brand-emblem" src="../../images/embleme/emblen1.png" alt="">
+        <span class="brand-copy"><strong>IGAME<span>RPG</span></strong><small>Gemeinsam spielen. Geschichten erleben.<br>Abenteuer schreiben.</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+        <a class="active" href="#start">Startseite</a><a href="#spiele">Spiele</a><a href="#chat">Chat</a><a href="#community">Forum</a><a href="#infoportale">Infoportale</a><a href="#community">Community</a><a href="#footer">Über uns</a>
+      </nav>
+      <a class="register-link" href="#registrierung"><span class="register-gear">⚙</span><span>Registrierung ausschließlich<br>über Anope IRC Services</span></a>
+    </header>
+
+    <main id="start">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Willkommen bei <span></span></p>
+          <h1 id="hero-title">IgameRPG</h1>
+          <div class="ornament-rule"><i></i><img src="../../images/ornaments/ornaments.png" alt=""><i></i></div>
+          <p class="hero-tagline">Deine Community. Deine Spiele. Deine Geschichte.</p>
+          <p class="hero-description">Ob Werwolf, Mafia oder unser eigener RPG-Kampfsimulator –<br>hier findest du Mitspieler, Wissen und ein Zuhause für deine Abenteuer.</p>
+          <a class="gold-button" href="#spiele">Die Spielwelten entdecken <span>➜</span></a>
+        </div>
+        <div class="hero-caption"><span>✦</span> Seit 2012 · Eine Community, unzählige Geschichten <span>✦</span></div>
+      </section>
+
+      <section class="games-section" id="spiele" aria-labelledby="games-title">
+        <div class="section-kicker"><span></span><h2 id="games-title">Unsere Spiele</h2><span></span></div>
+        <div class="game-grid">
+          <a class="game-card wolf" href="#spiel-details" data-game="Werwolf">
+            <img class="game-frame" src="../../images/rahmen/rahmen1.png" alt="">
+            <span class="game-scene wolf-scene" role="img" aria-label="Nächtlicher Wald mit Vollmond und Wolf"></span>
+            <span class="game-copy"><strong>Werwolf</strong><small>Vertrauen ist gut. Überleben ist besser.</small></span>
+            <img class="game-symbol" src="../../images/embleme/emblen2.png" alt="">
+          </a>
+          <a class="game-card mafia" href="#spiel-details" data-game="Mafia">
+            <img class="game-frame" src="../../images/rahmen/rahmen2.png" alt="">
+            <span class="game-scene mafia-scene" role="img" aria-label="Nächtliche Großstadt"></span>
+            <span class="game-copy"><strong>Mafia</strong><small>Macht. Einfluss. Loyalität.</small></span>
+            <img class="game-symbol" src="../../images/embleme/emblen3.png" alt="">
+          </a>
+          <a class="game-card rpg" href="#spiel-details" data-game="RPG-Kampfsimulator">
+            <img class="game-frame" src="../../images/rpg-rahmen/rpg-rahmen1.png" alt="">
+            <span class="game-scene rpg-scene" role="img" aria-label="Epische Fantasy-Bergwelt"></span>
+            <span class="game-copy"><strong>RPG-Kampfsimulator</strong><small>Stärke. Taktik. Ruhm.</small></span>
+            <img class="game-symbol" src="../../images/embleme/emblen4.png" alt="">
+          </a>
+        </div>
+        <div class="game-detail" id="spiel-details" aria-live="polite">
+          <img src="../../images/embleme/emblen1.png" alt="" class="detail-emblem">
+          <div><p class="eyebrow">Dein nächstes Abenteuer</p><h3>Wähle deine Spielwelt</h3><p>Entdecke spannende Spielwelten und werde Teil unserer Gemeinschaft.</p></div>
+        </div>
+      </section>
+
+      <section class="feature-grid" aria-label="Community-Angebote">
+        <article class="feature-panel" id="chat">
+          <img src="../../images/embleme/emblen2.png" alt="" class="feature-emblem">
+          <div><h2>Chat &amp; Community</h2><p>IgameRPG verbunden. Echt. Gemeinschaftlich. Unser Chat bringt dich mit der Community zusammen – direkt, unkompliziert und immer da.</p><a href="#community">Chat entdecken <span>↗</span></a></div>
+          <img src="../../images/ornaments/ornaments.png" alt="" class="feature-ornament">
+        </article>
+        <article class="feature-panel" id="infoportale">
+          <img src="../../images/embleme/emblen3.png" alt="" class="feature-emblem">
+          <div><h2>Infoportale</h2><p>Wissen, Guides und Hintergründe zu unseren Spielen. Alles an einem Ort – übersichtlich, aktuell und von der Community für die Community.</p><a href="#community">Wissen entdecken <span>↗</span></a></div>
+          <img src="../../images/ornaments/ornaments.png" alt="" class="feature-ornament">
+        </article>
+        <article class="feature-panel registration-panel" id="registrierung">
+          <img src="../../images/embleme/emblen4.png" alt="" class="feature-emblem">
+          <div><h2>Registrierung</h2><p>Ausschließlich über Anope IRC Services. Sicher. Einheitlich. Gemeinschaftlich.</p><a href="#footer">Mehr zur Registrierung <span>↗</span></a></div>
+          <img src="../../images/ornaments/ornaments.png" alt="" class="feature-ornament">
+        </article>
+      </section>
+
+      <section class="community-strip" id="community"><span class="strip-star">✥</span><strong>Gemeinsam mehr als nur ein Spiel</strong><img src="../../images/ornaments/ornaments.png" alt=""><p>Wir sind eine Community. Wir schreiben Geschichten. Wir erleben Abenteuer.</p><span class="strip-star">✥</span></section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-brand"><a class="brand" href="#start"><img class="brand-emblem" src="../../images/embleme/emblen1.png" alt=""><span class="brand-copy"><strong>IGAME<span>RPG</span></strong><small>Gemeinsam spielen. Geschichten erleben.<br>Abenteuer schreiben.</small></span></a></div>
+      <div class="footer-column"><h3>Navigation</h3><a href="#start">Startseite</a><a href="#spiele">Spiele</a><a href="#chat">Chat</a><a href="#community">Forum</a><a href="#infoportale">Infoportale</a><a href="#community">Community</a></div>
+      <div class="footer-column"><h3>Rechtliches</h3><a href="#footer">Impressum</a><a href="#footer">Datenschutz</a><a href="#footer">Nutzungsbedingungen</a><a href="#footer">Community-Regeln</a></div>
+      <div class="footer-column service-column"><h3>Anope IRC Services</h3><p>Registrierung und Kontoverwaltung über unsere Services.</p><img src="../../images/embleme/emblen4.png" alt=""></div>
+      <div class="footer-bottom"><span>© IgameRPG – Eine Community. Ein Abenteuer. Unzählige Geschichten.</span><span>Seit 2012 · Mit Leidenschaft für gemeinsame Abenteuer.</span></div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
